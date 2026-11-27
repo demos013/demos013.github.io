@@ -2,4 +2,4 @@
 
 Personal AI Agent App
 
-- [Privacy Policy](https://github.io)
+- [Privacy Policy](https://demos013.github.io/)
